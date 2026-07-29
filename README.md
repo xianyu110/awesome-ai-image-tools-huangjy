@@ -13,6 +13,12 @@ This list includes tools for:
 
 If you are looking for modern **AI-powered image editing tools**, this list will help you find the best options.
 
+### GPT Image 2
+
+🔗 https://gptimage2.asia/
+
+AI image generator and editor for marketing visuals, ecommerce product images, social media graphics, and branded content.
+
 ---
 
 # AI Background Removers
